@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="346" viewBox="0 0 1040 346" role="img" aria-labelledby="title desc">
+<title id="title">MT5 P&amp;L Editor · Simulated quote replay</title>
+<desc id="desc">Fictional gold price chart. BUY at 4000.00, Bid 4001.25, 0.05 lots of 100 units. Estimated profit 6.25 USD.</desc>
+<rect width="1040" height="346" rx="16" fill="#0c1422"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#ebf2ff">
+<text x="36" y="49" font-size="22" font-weight="700">XAUUSD</text>
+<text x="154" y="49" font-size="17" fill="#99afcd">Quote replay</text>
+<rect x="853" y="23" width="150" height="35" rx="17" fill="#323024"/>
+<text x="928" y="46" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1.4" fill="#ffda80">SIMULATION</text>
+<path d="M36 77H1004M700 77V312M36 137H653M36 197H653M36 257H653M36 312H653M92 77V312M202 77V312M312 77V312M422 77V312M532 77V312" stroke="#203248" fill="none"/>
+<path d="M38 271L89 243L142 278L194 236L244 202L297 212L350 170L402 189L455 143L508 156L560 116" stroke="#52dec1" stroke-linejoin="round" stroke-width="4" fill="none"/>
+<path d="M36 116H575" stroke="#52dec1" stroke-width="1.5"/>
+<path d="M36 236H575" stroke="#559dff" stroke-width="2.5" stroke-dasharray="10 6"/>
+<circle cx="194" cy="236" r="6" fill="#559dff"/><circle cx="560" cy="116" r="6" fill="#52dec1"/>
+<g font-family="Consolas,monospace" font-size="17">
+<text x="38" y="221" fill="#79b2ff">BUY 0.05</text><text x="38" y="105" fill="#52dec1">BID</text>
+<text x="583" y="122" fill="#52dec1">4001.25</text><text x="583" y="242" fill="#79b2ff">4000.00</text>
+</g>
+<text x="737" y="121" font-size="17" fill="#99afcd">Floating P&amp;L</text>
+<text x="734" y="179" font-size="46" font-weight="700" fill="#52dec1">+6.25 USD</text>
+<g font-size="17" fill="#bfcfe3"><text x="737" y="226">Price change</text><text x="737" y="262">Lots</text><text x="737" y="298">Units per lot</text></g>
+<g font-size="18" text-anchor="end"><text x="998" y="226">+1.25</text><text x="998" y="262">0.05</text><text x="998" y="298">100</text></g>
+</g></svg>

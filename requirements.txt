@@ -1,0 +1,11 @@
+# Windows x64 / Python 3.13。Tkinter 随 Python 安装。
+numpy==2.4.6
+opencv-python==4.13.0.92
+Pillow==12.2.0
+
+# 价格轴和文字识别。vision.py 使用此版 RapidOCR 的内部接口。
+rapidocr-onnxruntime==1.2.3
+onnxruntime==1.26.0
+
+# 系统未配置 ffmpeg 时供导出使用。ffplay 和 ffprobe 需另行配置。
+imageio-ffmpeg==0.6.0
